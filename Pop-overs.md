@@ -16,3 +16,10 @@ A popover can be activated by either a click on or hover over an object. A popov
 
 - Title, text, link and image should be configurable
 
+# Popover budget slider
+![](https://github.com/be-addy/beaddy-components/blob/master/__wikiImages__/popover_slider.png)
+
+- Slider range needs to be configurable
+- Title needs to be configurable
+- Currency symbol needs to be configurable
+
