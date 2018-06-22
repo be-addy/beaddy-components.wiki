@@ -11,6 +11,6 @@
 
 <br/><br/>
 # Icon Button
-https://github.com/be-addy/beaddy-components/blob/master/__wikiImages__/button_icon_only.png
+![](https://github.com/be-addy/beaddy-components/blob/master/__wikiImages__/button_icon_only.png)
 
 - **icon** and **color** need to be configurable
