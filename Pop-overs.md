@@ -1,5 +1,5 @@
 A popover can be activated by either a click on or hover over an object. A popover should overlay other content.
-<br/>
+<br/><br/>
 # Popover menu
 
 ![](https://github.com/be-addy/beaddy-components/blob/master/__wikiImages__/popover_menu.png)
@@ -8,7 +8,7 @@ A popover can be activated by either a click on or hover over an object. A popov
 - Menu items should be configurable
 - Title should be configurable
 
-<br/><br/><br/>
+<br/><br/>
 # Popover info
 
 ![](https://github.com/be-addy/beaddy-components/blob/master/__wikiImages__/popover_info_link.png)
@@ -16,7 +16,7 @@ A popover can be activated by either a click on or hover over an object. A popov
 
 - Title, text, link and image should be configurable
 
-<br/><br/><br/>
+<br/><br/>
 # Popover budget slider
 ![](https://github.com/be-addy/beaddy-components/blob/master/__wikiImages__/popover_slider.png)
 
