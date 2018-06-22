@@ -1,3 +1,4 @@
+<br/><br/>
 # Text Button
 ![](https://github.com/be-addy/beaddy-components/blob/master/__wikiImages__/button_text_only.png)
 
