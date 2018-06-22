@@ -1,1 +1,2 @@
-Welcome to the beaddy-components wiki!
+All components are available in zeplin.
+
